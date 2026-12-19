@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Aurora Tab — группы закладок",
+  "short_name": "Aurora Tab",
+  "version": "1.4.0",
+  "description": "Новая вкладка с группами закладок: 4 темы, гибкая сетка, аккуратные иконки и синхронизация через Chrome.",
+  "minimum_chrome_version": "110",
+  "offline_enabled": true,
+  "permissions": ["storage", "favicon"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtHP62SPK7LvYN7R3o77xL5qCsBFN3yUnJ3PA7jrjpkXmzCL1WPR+Bga9K2TQMblI/e6c0+TNTkrJ2QfRUHjLbj2RCJRblFLMOXvebX7DD7Bl7t7yZVdlycIpL9vtZfRQHuBrSwJA+xfylqo12Ky2KgBGBQ8o8Kld+6zT2JhRYLdI24QgdxjfgFG4AE4U7wzn/Gc4Fefan/3Ep1dPMOO7NjvzkdKyfiHH19Ne30L77+cglgIlsQX2NC3pEdlHfL+BBORR7H2gItVNq1VlXofDKgvdVw6dK22Vo9k2sXWfDgXuWHEo5g7HjEhTmHZl2fSfL4NybYibbwvSsdXJcMzikQIDAQAB"
+}
